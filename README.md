@@ -1,10 +1,12 @@
+
+
 # PWA学习入门
 
 ### 点击下载[PPT(KEY)](https://pan.baidu.com/s/1pKL5ALt)
 
 ### 各分支代码内容
 #### stage-1  
-    注册service worker
+    注册service worker（`src/index.js`）
 
 #### stage-2
     缓存静态文件    
